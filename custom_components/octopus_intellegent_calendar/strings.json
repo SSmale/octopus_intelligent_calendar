@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Octopus Intelligent Calendar",
+        "description": "Select the Octopus Energy Intelligent Dispatching binary sensor that contains the completed_dispatches and/or planned_dispatches attributes.\n\nExample: {example}",
+        "data": {
+          "source_entity": "Source Entity"
+        }
+      }
+    },
+    "error": {
+      "entity_not_found": "The selected entity was not found",
+      "no_dispatches_attribute": "The selected entity does not have 'completed_dispatches' or 'planned_dispatches' attributes"
+    },
+    "abort": {
+      "already_configured": "This entity is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Calendar Options",
+        "data": {
+          "show_completed": "Show completed dispatches"
+        }
+      }
+    }
+  }
+}

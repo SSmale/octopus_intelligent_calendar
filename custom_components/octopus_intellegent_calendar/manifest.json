@@ -1,0 +1,12 @@
+{
+  "domain": "octopus_intelligent_calendar",
+  "name": "Octopus Intelligent Calendar",
+  "codeowners": ["@user"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/user/octopus_intelligent_calendar",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0",
+  "integration_type": "device"
+}
